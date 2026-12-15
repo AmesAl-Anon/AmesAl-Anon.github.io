@@ -50,6 +50,27 @@ body {
     max-height: 2.5rem !important;
   }
 }
+#main-navbar > .container {
+  display: block;
+}
+#main-navbar .navbar-burger {
+  display: block;
+}
+#main-navbar .navbar-menu {
+  display: none;
+}
+#main-navbar .navbar-menu.is-active {
+  display: block;
+}
+#main-navbar .navbar-end {
+  display: block;
+}
+@media (min-width: 1600px) {
+  #main-navbar > .container {
+    width: 100%;
+    max-width: none;
+  }
+}
 .navigation-item {
   text-transform: uppercase;
   font-size: 14px;

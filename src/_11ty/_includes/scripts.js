@@ -7,10 +7,13 @@ document.addEventListener("DOMContentLoaded", () => {
   if ($navbarBurgers.length > 0) {
     $navbarBurgers.forEach((el) => {
       el.addEventListener("click", () => {
-        const target = el.dataset.target;
-        const $target = document.getElementById(target);
+        const navbar = el.closest(".navbar");
+        const $target = navbar && navbar.querySelector(".navbar-menu");
+        if (!$target) return;
+
         el.classList.toggle("is-active");
         $target.classList.toggle("is-active");
+        el.setAttribute("aria-expanded", $target.classList.contains("is-active").toString());
       });
     });
   }

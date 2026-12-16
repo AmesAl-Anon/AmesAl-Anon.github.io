@@ -21,7 +21,7 @@ details: |
     | 7PM - 8PM | Tue | United Church of Christ, 217 6th ST, Ames, Iowa 50010 | Parlor (East door off parking lot) | How it Works |
 ---
 
-- Comfy chairs
+- Very comfy chairs
 - Zoom available
 - Open to families & friends of alcoholics + observers welcome too
 

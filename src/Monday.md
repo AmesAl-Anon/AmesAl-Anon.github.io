@@ -23,7 +23,7 @@ details: |
 ---
 
 - Anyone new to Al-Anon
-- Open to families and friends of alcoholics and observers welcome too
+- Open to families & friends of alcoholics + observers welcome too
 - Plenty of free parking
 - Al-Anon meeting in Ames, Iowa every Monday evening
 

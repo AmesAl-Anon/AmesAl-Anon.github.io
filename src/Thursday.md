@@ -16,7 +16,7 @@ permalink: /Thursday/
 details: |
     | Time  | Day | Address       | Room  |  Name |
     |--------|-----|------------|-----------|----------|
-    | 5:45PM - 6:45PM | Thu | 1201 McCormick Ave, Ames, Iowa 50010 | Al-Anon room (look for Al-Anon sign) | Daily Hope & Courage |
+    | 5:45PM - 6:45PM | Thu | 1201 McCormick Ave, Ames, Iowa 50010 | Al-Anon room (Al-Anon sign above door) | Daily Hope & Courage |
 ---
 
 - Open to families and friends of alcoholics

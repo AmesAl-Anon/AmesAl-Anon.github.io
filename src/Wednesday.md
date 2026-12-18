@@ -16,10 +16,10 @@ description: '1201 McCormick AVE, Ames Iowa 50010. Ames Iowa Al-Anon AFG "Progre
 details: |
     | Time.  | Day | Address           | Room      | Name |
     |--------|-----|------------------|-----------|--------------|
-    | 7PM - 8PM | Wed | 1201 McCormick Ave, Ames, Iowa 50010 | Al-Anon room (look for Al-Anon sign) | Progress Not Perfection |
+    | 7PM - 8PM | Wed | 1201 McCormick Ave, Ames, Iowa 50010 | Al-Anon room (look for Al-Anon sign above door) | Progress Not Perfection |
 ---
  
-- Open to families & friends of alcoholics + observers welcome too
+- Open to families & friends of alcoholics & Observers Welcome
 - Plenty of free parking
 
 ### Al-Anon meeting in Ames Iowa every Wednesday evening

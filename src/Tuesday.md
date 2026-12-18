@@ -23,6 +23,6 @@ details: |
 
 - Very comfy chairs
 - Zoom available
-- Open to families & friends of alcoholics + observers welcome too
+- Open to families & friends of alcoholics + Observers Welcome
 
 ### Al-Anon meeting in Ames Iowa every Tuesday evening

@@ -43,8 +43,11 @@ npm run quiet    Ed H 5/12/2026 #}
 
 {% for pageitem in pagination.items %}
 
-    <h3><a href ="{{pageitem.page.url}}">{{ pageitem.data.title }}</a></h3>
-    <p>{{ pageitem.data.details | markdownify | safe }}</p>
+<div class="card">
+  <div class="card-title"><a href="{{ pageitem.page.url }}">{{ pageitem.data.title }}</a></div>
+  <div class="card-details">{{ pageitem.data.details | markdownify | safe }}</div>
+</div>
+    <p></p>
 {% endfor %}
 
 ### [How can Al-Anon Help Me?](https://al-anon.org/newcomers/)

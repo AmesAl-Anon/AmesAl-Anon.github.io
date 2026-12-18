@@ -19,11 +19,11 @@ description: '1201 McCormick Ave, Ames Iowa 50010. Ames Iowa Beginners Al-Anon m
 details: |
     | Time   | Day | Address           | Room      |   Name |
     |--------|-----|------------------|-----------|--------------|
-    | 7:10PM - 7:50PM | Mon | 1201 McCormick Ave, Ames, Iowa 50010 | Al-Anon room (Look for Al-Anon sign) | Beginners |
+    | 7:10PM - 7:50PM | Mon | 1201 McCormick Ave, Ames, Iowa 50010 | Al-Anon room (Look for Al-Anon sign above door) | Beginners |
 ---
 
 - Anyone new to Al-Anon
-- Open to families & friends of alcoholics + observers welcome too
+- Open to families & friends of alcoholics + Observers always welcome
 - Plenty of free parking
 - Al-Anon meeting in Ames, Iowa every Monday evening
 
